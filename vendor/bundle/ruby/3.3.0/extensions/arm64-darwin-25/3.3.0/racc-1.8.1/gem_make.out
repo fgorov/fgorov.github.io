@@ -1,0 +1,18 @@
+current directory: /Users/finngorov/Documents/GitHub/fgorov.github.io/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+/Users/finngorov/.rbenv/versions/3.3.5/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/finngorov/Documents/GitHub/fgorov.github.io/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250911-31564-v46fed sitelibdir\=./.gem.20250911-31564-v46fed clean
+
+current directory: /Users/finngorov/Documents/GitHub/fgorov.github.io/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250911-31564-v46fed sitelibdir\=./.gem.20250911-31564-v46fed
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+
+current directory: /Users/finngorov/Documents/GitHub/fgorov.github.io/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250911-31564-v46fed sitelibdir\=./.gem.20250911-31564-v46fed install
+/usr/bin/install -c -m 0755 cparse.bundle ./.gem.20250911-31564-v46fed/racc
+
+current directory: /Users/finngorov/Documents/GitHub/fgorov.github.io/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250911-31564-v46fed sitelibdir\=./.gem.20250911-31564-v46fed clean
